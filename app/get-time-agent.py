@@ -19,7 +19,7 @@ tools = [{
 }]
 
 # 3. Agent loop
-messages = [{"role": "user", "content": "What time is it right now?"}]
+messages = [{"role": "user", "content": "What time is it right now? /no_think"}]
 
 while True:
     res = client.chat.completions.create(
